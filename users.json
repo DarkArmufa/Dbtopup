@@ -1,0 +1,23 @@
+[
+  {
+    "id": "38c83b70-a5f2-44d4-8cb8-421baf1f9804",
+    "username": "admin",
+    "email": "admin@h2hapi.local",
+    "password": "$2b$10$vehupdaDB6Thapulp8M4Ou2J7tv8KQaa3G5NLdIQCvOgUxP8ZzHVK",
+    "role": "admin",
+    "google_id": null,
+    "apikey": "OKAPI-FFCCE939176607D6",
+    "balance": 0,
+    "email_verified": true,
+    "verify_token": null,
+    "verify_token_expires": null,
+    "twofa_enabled": false,
+    "twofa_otp": null,
+    "twofa_otp_expires": null,
+    "reset_token": null,
+    "reset_token_expires": null,
+    "read_announcements": [],
+    "created_at": "2026-12-20T16:53:59.321Z",
+    "updated_at": "2026-12-20T16:53:59.322Z"
+  }
+]
